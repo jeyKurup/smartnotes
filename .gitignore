@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Data (user notes — not committed)
+data/
+docs/summaries/
+
+# Claude Code local overrides (not shared)
+.claude/settings.local.json
+
+# Editor
+.vscode/settings.json
+.idea/
+
+# macOS
+.DS_Store
